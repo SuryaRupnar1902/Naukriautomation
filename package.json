@@ -1,0 +1,33 @@
+{
+  "name": "naukri-playwright-automation",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright automation for Naukri.com job applications",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:trace": "npx playwright test --trace on",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://www.naukri.com",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "naukri",
+    "job-application"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
